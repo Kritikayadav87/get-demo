@@ -1,5 +1,4 @@
 <<<<<<< HEAD
 hello from main branch - change B
-=======
-helloooo
+hello from feature branch - change A
 >>>>>>> feature-conflict
